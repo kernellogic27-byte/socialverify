@@ -1,0 +1,1 @@
+Upload these files to your frontend repository. After deploying backend, replace the placeholder URL in config.js with your actual Render URL, then commit/redeploy.
